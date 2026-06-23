@@ -26,10 +26,10 @@ jobs:
         run: npm run build
 
       - name: ☕ Configurer Java (pour Android)
-        uses: actions/setup-java@v3
+        uses: actions/setup-java@v4
         with:
           distribution: 'zulu'
-          java-version: '17'
+          java-version: '21'
 
       - name: 📱 Préparer Capacitor Android
         run: |
